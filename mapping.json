@@ -1,0 +1,360 @@
+{
+  "updated": "2026-12-24",
+  "channel": {
+    "name": "حكاية",
+    "handle": "@hikaya.ma.darija",
+    "channel_id": "UC9M_tqOCLHU-2eLwYhMHD0w"
+  },
+  "drive_folder": {
+    "name": "Channel renders / حكاية",
+    "id": "1fy_pHVveArjgW6VlGCcssLRBTIntvDFd"
+  },
+  "how_to_match": [
+    "1) get the YouTube duration (browser: document.querySelector('video').duration) and the title",
+    "2) compare with duration_s here: a match within ~0.2s is a strong candidate",
+    "3) confirm visually: fetch https://i.ytimg.com/vi/<id>/maxresdefault.jpg and compare with the ep's thNN.jpg artwork (the same drawing + same headline text)",
+    "4) never match on episode order: epNN is not publish order (ep02 was published 20 Dec, ep01 on 23 Dec, ep03 on 24 Dec)"
+  ],
+  "episodes": [
+    {
+      "ep": "ep01",
+      "drive_video": {
+        "name": "ep01.mp4",
+        "id": "1Kf1D4onih-ndanaejmI6TwZowAHBvp_G",
+        "bytes": 8965087
+      },
+      "drive_thumb": {
+        "name": "th01.jpg",
+        "id": "1ZckbEz2tQPXaeTgwYmTRDFOh0W4LLCT4",
+        "bytes": 657985
+      },
+      "duration_s": 46.916667,
+      "video_id": "k1hIMhJvURA",
+      "title": "11 مرة قالو ليا لا",
+      "verified": true,
+      "evidence": "thumbnail th01 matches YouTube maxres thumbnail"
+    },
+    {
+      "ep": "ep02",
+      "drive_video": {
+        "name": "ep02.mp4",
+        "id": "1bSMF5H9J6rGUS3Z2Sk57icKoRrez4o9q",
+        "bytes": 8886106
+      },
+      "drive_thumb": {
+        "name": "th02.jpg",
+        "id": "1wrfmsHfgcjPOgQDEiUd658EV_3uSOiHE",
+        "bytes": 548494
+      },
+      "duration_s": 46.833,
+      "video_id": "1SfJK2sAwKI",
+      "title": "ابدا دابا، ماشي من غدا",
+      "verified": true,
+      "evidence": "thumbnail th02 matches YouTube maxres thumbnail"
+    },
+    {
+      "ep": "ep03",
+      "drive_video": {
+        "name": "ep03.mp4",
+        "id": "1Us42fL1AH9q_rezJ5a3C_5dXaKj8tmGH",
+        "bytes": 9988799
+      },
+      "drive_thumb": {
+        "name": "th03.jpg",
+        "id": "1zroF1S2bkQuA-vuwA1mrA2nxBSXAum_m",
+        "bytes": 670662
+      },
+      "duration_s": 46.666667,
+      "video_id": "yjPUy0wTsVE",
+      "title": "التزم بالروتين، ماشي بالمزاج",
+      "verified": true,
+      "evidence": "thumbnail th03 matches YouTube maxres thumbnail + duration"
+    },
+    {
+      "ep": "ep04",
+      "drive_video": {
+        "name": "ep04.mp4",
+        "id": "1PvzCqlVWcv_zmEZN2ncwnNXXd5imvZrk",
+        "bytes": 9106137
+      },
+      "drive_thumb": {
+        "name": "th04.jpg",
+        "id": "14OA_UfBVBXOdkJu6iezr1zRqGEQlUOmJ",
+        "bytes": 561191
+      },
+      "duration_s": 45.208,
+      "video_id": null,
+      "title": null,
+      "verified": false
+    },
+    {
+      "ep": "ep05",
+      "drive_video": {
+        "name": "ep05.mp4",
+        "id": "1STm0nwg3G0Zid8WXPsydKzlI7c6ka07o",
+        "bytes": 7492914
+      },
+      "drive_thumb": {
+        "name": "th05.jpg",
+        "id": "1s2NDHyzxO9F2oXYZG5X25E5qrkYEwj3y",
+        "bytes": 569227
+      },
+      "duration_s": 39.125,
+      "video_id": null,
+      "title": null,
+      "verified": false
+    },
+    {
+      "ep": "ep06",
+      "drive_video": {
+        "name": "ep06.mp4",
+        "id": "1TsRjAXhLn4zEPWtKm7Ci-0cKelP_EXr9",
+        "bytes": 9950752
+      },
+      "drive_thumb": {
+        "name": "th06.jpg",
+        "id": "1td-1H_326J8zQfA7IYAQ-xDC532attU0",
+        "bytes": 612864
+      },
+      "duration_s": 43.0,
+      "video_id": null,
+      "title": null,
+      "verified": false
+    },
+    {
+      "ep": "ep07",
+      "drive_video": {
+        "name": "ep07.mp4",
+        "id": "1KOSwSGo9MNGTRwKMOnMImi3TqjQyjg2t",
+        "bytes": 9249156
+      },
+      "drive_thumb": {
+        "name": "th07.jpg",
+        "id": "1Vx8sKUiR8jERITeAUk3F9tqFD4Hp1u87",
+        "bytes": 605317
+      },
+      "duration_s": 39.333,
+      "video_id": null,
+      "title": null,
+      "verified": false
+    },
+    {
+      "ep": "ep08",
+      "drive_video": {
+        "name": "ep08.mp4",
+        "id": "1FT2UmjwDrEbrmyhZVcvDChl-zgVVZB_S",
+        "bytes": 7414823
+      },
+      "drive_thumb": {
+        "name": "th08.jpg",
+        "id": "1OfTDbVBIqK7yP4kTzt5-knLP7YqORV5E",
+        "bytes": 659425
+      },
+      "duration_s": 34.833,
+      "video_id": null,
+      "title": null,
+      "verified": false
+    },
+    {
+      "ep": "ep09",
+      "drive_video": {
+        "name": "ep09.mp4",
+        "id": "12pcdQVwgNB9fjRFuiURVKTPCUMkXhE7a",
+        "bytes": 8958780
+      },
+      "drive_thumb": {
+        "name": "th09.jpg",
+        "id": "1zjAc3GGZXRf2XAblDx6d7jdmbWplJtHr",
+        "bytes": 713589
+      },
+      "duration_s": 36.125,
+      "video_id": null,
+      "title": null,
+      "verified": false
+    },
+    {
+      "ep": "ep10",
+      "drive_video": {
+        "name": "ep10.mp4",
+        "id": "13WeqqMRa7PGU_ALqa3aQt0aF3I1sn3uv",
+        "bytes": 8578590
+      },
+      "drive_thumb": {
+        "name": "th10.jpg",
+        "id": "1VX1XZ65R8m2DZBkjViPaW4mg9ytwKpiW",
+        "bytes": 498621
+      },
+      "duration_s": 38.25,
+      "video_id": null,
+      "title": null,
+      "verified": false
+    },
+    {
+      "ep": "ep11",
+      "drive_video": {
+        "name": "ep11.mp4",
+        "id": "14RSSDJHUg7j4dfZwbNxY95A_owaBRZCe",
+        "bytes": 9123858
+      },
+      "drive_thumb": {
+        "name": "th11.jpg",
+        "id": "1P0O5C4tfryu9QoBaaejyaDq0sEj9IdL9",
+        "bytes": 630458
+      },
+      "duration_s": 38.458,
+      "video_id": null,
+      "title": null,
+      "verified": false
+    },
+    {
+      "ep": "ep12",
+      "drive_video": {
+        "name": "ep12.mp4",
+        "id": "1bAwoNjri9POdCBKlTTeALgiuqLFr9E0g",
+        "bytes": 9043814
+      },
+      "drive_thumb": {
+        "name": "th12.jpg",
+        "id": "1f2zPnbCp19hoo0_l0-lLgfSrhyTqOT4e",
+        "bytes": 573524
+      },
+      "duration_s": 38.416667,
+      "video_id": null,
+      "title": null,
+      "verified": false
+    },
+    {
+      "ep": "ep13",
+      "drive_video": {
+        "name": "ep13.mp4",
+        "id": "1EB2L87Zio0QMZ30PL0kB5QTcFLe276TU",
+        "bytes": 7767852
+      },
+      "drive_thumb": {
+        "name": "th13.jpg",
+        "id": "1r0Lk31tXrk6ezrinSJsLnNHcimBajHM_",
+        "bytes": 540716
+      },
+      "duration_s": 36.625,
+      "video_id": null,
+      "title": null,
+      "verified": false
+    },
+    {
+      "ep": "ep14",
+      "drive_video": {
+        "name": "ep14.mp4",
+        "id": "11E7vqycaCtFtJIotaGbNMnXs13xU6DyI",
+        "bytes": 8791541
+      },
+      "drive_thumb": {
+        "name": "th14.jpg",
+        "id": "1p07TvJJq-DU4X-pH66SHmRXCjM7mPZYZ",
+        "bytes": 617956
+      },
+      "duration_s": 39.833,
+      "video_id": null,
+      "title": null,
+      "verified": false
+    },
+    {
+      "ep": "ep15",
+      "drive_video": {
+        "name": "ep15.mp4",
+        "id": "1ZsfW-lPK56BBXvsS28y9pPDWqPW3AExS",
+        "bytes": 9319706
+      },
+      "drive_thumb": {
+        "name": "th15.jpg",
+        "id": "1DaZz0OHJ0FXUYL1UoJ_DfX9goVIyw-GM",
+        "bytes": 574268
+      },
+      "duration_s": 41.166667,
+      "video_id": null,
+      "title": null,
+      "verified": false
+    },
+    {
+      "ep": "ep16",
+      "drive_video": {
+        "name": "ep16.mp4",
+        "id": "1rOakqRJ6KuxnGHCjnmU9oU5n84BXtw36",
+        "bytes": 8653658
+      },
+      "drive_thumb": {
+        "name": "th16.jpg",
+        "id": "1tAwu6O5Jj2WLqQugIcj56BAiXjWIhLzA",
+        "bytes": 609423
+      },
+      "duration_s": 40.958,
+      "video_id": null,
+      "title": null,
+      "verified": false
+    },
+    {
+      "ep": "ep17",
+      "drive_video": {
+        "name": "ep17.mp4",
+        "id": "1O86Y0shrw5X4CGVGa4NTAuXM2kbzGdLh",
+        "bytes": 8999454
+      },
+      "drive_thumb": {
+        "name": "th17.jpg",
+        "id": "1EF1sa7J_5fAkeSVZIETaWO4BFVdG8j78",
+        "bytes": 462536
+      },
+      "duration_s": 41.5,
+      "video_id": null,
+      "title": null,
+      "verified": false
+    },
+    {
+      "ep": "ep18",
+      "drive_video": {
+        "name": "ep18.mp4",
+        "id": "10F2IyntmL992DMuE8_nhBYvL4VltQSQw",
+        "bytes": 9267374
+      },
+      "drive_thumb": {
+        "name": "th18.jpg",
+        "id": "1nZPPdEvSDmRjyuCayuIoLovoQLHv073-",
+        "bytes": 612784
+      },
+      "duration_s": 39.416667,
+      "video_id": null,
+      "title": null,
+      "verified": false
+    }
+  ],
+  "by_id_files": [
+    {
+      "name": "1SfJK2sAwKI.mp4",
+      "id": "1KyCz3S8n-meRmuTz273KvHs2_YkHJnzl",
+      "bytes": 8886106,
+      "modified": "Thursday, December 24, 2026, 2:09:05 AM +00"
+    },
+    {
+      "name": "KUc1AUkwjSY.mp4",
+      "id": "1kefM91LVKwknuUDkLKnhRWKBmZgt-dSg",
+      "bytes": 16831055,
+      "modified": "Thursday, December 24, 2026, 2:09:53 AM +00"
+    },
+    {
+      "name": "fihwtOz1G0I.mp4",
+      "id": "1G-6Qyahr2fGBYlCz6ZUPkZyOC9Qdrh1w",
+      "bytes": 8316312,
+      "modified": "Tuesday, December 22, 2026, 2:08:16 AM +00"
+    },
+    {
+      "name": "k1hIMhJvURA.mp4",
+      "id": "1EwZ9VxVxku5PTo5AqtU3RmpRi_Ixze_r",
+      "bytes": 8965087,
+      "modified": "Thursday, December 24, 2026, 2:09:09 AM +00"
+    }
+  ],
+  "notes": [
+    "published versions can differ from the Drive render in length (e.g. KUc1AUkwjSY 47.741s vs nearest ep 46.917s) so duration alone is not enough",
+    "6dEfUrdYO3c (الثقة في النفس, 30.041s) and fihwtOz1G0I (3 أيام؟ ولا 3 سيمانات؟, 64.581s) have no epNN file in this folder",
+    "thumbs in Drive are 804x1429 JPEG; YouTube maxresdefault is 1280x720 cropped from the vertical frame"
+  ]
+}
